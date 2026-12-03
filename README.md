@@ -1,10 +1,7 @@
 <div align="center">
 
 <!-- Banner -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:8B5CF6&height=180&section=header&text=&fontSize=0" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:8B5CF6&height=180&section=header&text=&fontSize=0" />
-</picture>
+<img src="assets/header.svg" width="100%" alt="" />
 
 <!-- Avatar -->
 <img src="joseph-ip.png" alt="Joseph" width="160" style="border-radius: 50%; margin-top: -100px; border: 4px solid #8B5CF6;" />
@@ -95,10 +92,7 @@ ReAct + LangGraph 客房服务 Agent，v1 基础框架 → v2 云端 → v3 本�
 <div align="center">
 
 <!-- Footer wave -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:3B82F6&height=100&section=footer&text=&fontSize=0" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:3B82F6&height=100&section=footer&text=&fontSize=0" />
-</picture>
+<img src="assets/footer.svg" width="100%" alt="" />
 
 ![Views](https://komarev.com/ghpvc/?username=JosephHu04&color=8B5CF6&style=flat-square&label=views)
 
