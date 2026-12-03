@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="100" viewBox="0 0 1280 100" role="img" aria-label="footer">
+  <defs>
+    <linearGradient id="fgrad" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 44C213 6 427 78 640 62C853 46 1066 8 1280 40V100H0Z" fill="url(#fgrad)"/>
+  <path d="M0 16C213 52 427 6 640 24C853 42 1066 8 1280 62V100H0Z" fill="url(#fgrad)" opacity="0.30"/>
+</svg>
