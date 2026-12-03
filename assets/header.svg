@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="180" viewBox="0 0 1280 180" role="img" aria-label="JosephHu04">
+  <defs>
+    <linearGradient id="hgrad" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 0H1280V86C1066 42 853 118 640 96C427 74 213 30 0 74Z" fill="url(#hgrad)"/>
+  <path d="M0 0H1280V120C1066 88 853 152 640 132C427 112 213 62 0 104Z" fill="url(#hgrad)" opacity="0.34"/>
+  <path d="M0 0H1280V52C1066 24 853 88 640 70C427 52 213 14 0 44Z" fill="#FFFFFF" opacity="0.10"/>
+</svg>
