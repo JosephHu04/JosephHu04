@@ -53,12 +53,8 @@
 
 <div align="center">
 
-<a href="https://github.com/JosephHu04/hotel-room-service-agent-v3">
-  <img src="https://img.shields.io/badge/🏨_Hotel_Agent_V3-30363D?style=for-the-badge&logo=github&logoColor=white&labelColor=58A6FF" />
-</a>
-&nbsp;
-<a href="https://github.com/JosephHu04/hotel-room-service-agent-v2">
-  <img src="https://img.shields.io/badge/🏨_Hotel_Agent_V2-30363D?style=for-the-badge&logo=github&logoColor=white&labelColor=8B5CF6" />
+<a href="https://github.com/JosephHu04/hotel-room-service-agent">
+  <img src="https://img.shields.io/badge/🏨_Hotel_Agent_V1--V3-30363D?style=for-the-badge&logo=github&logoColor=white&labelColor=58A6FF" />
 </a>
 
 </div>
