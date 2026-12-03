@@ -51,13 +51,44 @@
 
 ### 📌 Featured
 
-<div align="center">
-
-<a href="https://github.com/JosephHu04/hotel-room-service-agent">
-  <img src="https://img.shields.io/badge/🏨_Hotel_Agent_V1--V3-30363D?style=for-the-badge&logo=github&logoColor=white&labelColor=58A6FF" />
-</a>
-
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+<b>🏨 <a href="https://github.com/JosephHu04/hotel-ai-multi-agent">Hotel AI Multi-Agent</a></b><br>
+五星级酒店智能助手，6 个 Agent 协作处理设备报修、路线规划、点餐与服务请求。<br>
+<code>Python</code> <code>Multi-Agent</code> <code>SSE</code>
+</td>
+<td width="50%" valign="top">
+<b>🛎️ <a href="https://github.com/JosephHu04/hotel-room-service-agent">Hotel Room Service Agent</a></b><br>
+ReAct + LangGraph 客房服务 Agent，v1 基础框架 → v2 云端 → v3 本地化，五个版本完整留档。<br>
+<code>ReAct</code> <code>LangGraph</code> <code>Ollama</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>⚖️ <a href="https://github.com/JosephHu04/dual-judge">Dual-Judge</a></b><br>
+双 LLM 交叉验证的 Agent 评测框架，独立于具体 Agent，消除单模型偏见。<br>
+<code>Python</code> <code>LLM-as-Judge</code> <code>Dashboard</code>
+</td>
+<td width="50%" valign="top">
+<b>🏸 <a href="https://github.com/JosephHu04/sports-club-manager">Sports Club Manager</a></b><br>
+俱乐部会员与活动管理：会员注册、活动预约、候补队列、扫码签到、管理后台。<br>
+<code>Vue 3</code> <code>FastAPI</code> <code>SQLite/MySQL</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>🎓 <a href="https://github.com/JosephHu04/UniBridge">UniBridge</a></b><br>
+全球留学生导师与院校评价平台，覆盖 100+ QS 院校，三维导师雷达评分。<br>
+<code>Rails</code> <code>React</code>
+</td>
+<td width="50%" valign="top">
+<b>🤖 <a href="https://github.com/JosephHu04/JARVIS">JARVIS</a></b><br>
+基于多模态行为克隆与强化学习的鲁棒机器人抓取。<br>
+<code>PyTorch</code> <code>Reinforcement Learning</code>
+</td>
+</tr>
+</table>
 
 ---
 
